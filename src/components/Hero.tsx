@@ -96,9 +96,7 @@ export default function Hero() {
           <motion.div style={reduced ? {} : { y: photoY, scale: photoScale }}>
             <motion.div className="relative" style={{ x, y }} initial={reduced ? false : { opacity: 0.24, scale: 1.045 }}
               animate={{ opacity: 1, scale: 1 }} transition={{ duration: 1.02, ease: smooth, delay: 0.05 }}>
-              <img className="portrait" src="/media/on-dev.webp" srcSet="/media/on-dev-sm.webp 512w, /media/on-dev.webp 800w" sizes="(max-width: 580px) 106vw, (max-width: 1024px) 69vw, 55vh" fetchPriority="high" width="800" height="1200" alt="ON-Dev — IT-разработчик и интегратор" draggable="false" />
-              <img className="absolute left-[28%] top-[43.333333%] h-auto w-[44%]" src="/media/on-dev-print.webp" width="352" height="160" fetchPriority="high" alt="" draggable="false" />
-              <img className="rim-light" src="/media/edge.webp" width="640" height="960" alt="" aria-hidden="true" />
+              <img className="portrait" src="/media/on-dev.webp" fetchPriority="high" width="358" height="650" alt="ON-Dev — IT-разработчик и интегратор" draggable="false" />
             </motion.div>
           </motion.div>
         </div>

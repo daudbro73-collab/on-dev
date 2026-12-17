@@ -1,0 +1,13 @@
+{
+  "name": "ON-Dev — IT-решения для бизнеса",
+  "short_name": "ON-Dev",
+  "lang": "ru",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#101212",
+  "theme_color": "#101212",
+  "icons": [
+    { "src": "/icon-192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "/icon-512.png", "type": "image/png", "sizes": "512x512" }
+  ]
+}
